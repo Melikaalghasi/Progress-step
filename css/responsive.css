@@ -1,0 +1,10 @@
+@media (max-width: 480px) {
+    .wrapper {
+        padding: 25px 20px;
+    }
+    .circle {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+}
